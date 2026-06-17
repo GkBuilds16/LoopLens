@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+slowapi
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+spacy
+sentence-transformers
+requests
+beautifulsoup4
+pydantic
+pydantic-settings

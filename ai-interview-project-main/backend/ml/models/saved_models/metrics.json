@@ -1,0 +1,7 @@
+{
+    "model": "XGBoost",
+    "dataset_size": 635,
+    "num_classes": 39,
+    "top_1_accuracy": 9.45,
+    "top_3_accuracy": 25.98
+}

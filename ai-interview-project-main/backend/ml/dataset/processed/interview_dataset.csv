@@ -1,0 +1,636 @@
+company,role,level,topic,pattern,role_enc,level_enc,topic_enc,target,target_enc
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,graph,dynamic programming,0,1,6,graph | dynamic programming,17
+google,swe,l3,string,greedy,0,1,13,string | greedy,33
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,greedy,heap,0,1,7,greedy | heap,20
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l4,heap,heap,0,2,10,heap | heap,24
+google,swe,l3,intervals,sweep line,0,1,11,intervals | sweep line,25
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,graph,topological sort,0,1,6,graph | topological sort,19
+google,swe,l3,array,sliding window,0,1,0,array | sliding window,4
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,greedy,heap,0,1,7,greedy | heap,20
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,array,sliding window,0,1,0,array | sliding window,4
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,sliding window,0,2,13,string | sliding window,35
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,graph,dijkstra,0,2,6,graph | dijkstra,15
+google,swe,l3,matrix,dynamic programming,0,1,12,matrix | dynamic programming,29
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,backtracking,dfs,0,1,1,backtracking | dfs,6
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,intervals,sweep line,0,1,11,intervals | sweep line,25
+google,swe,l3,divide conquer,binary search,0,1,4,divide conquer | binary search,9
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,graph,dijkstra,0,2,6,graph | dijkstra,15
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l4,matrix,bfs,0,2,12,matrix | bfs,27
+google,swe,l4,intervals,sweep line,0,2,11,intervals | sweep line,25
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,heap,heap,0,2,10,heap | heap,24
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,array,binary search,0,2,0,array | binary search,0
+google,swe,l4,matrix,dfs,0,2,12,matrix | dfs,28
+google,swe,l3,dynamic programming,greedy,0,1,5,dynamic programming | greedy,12
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,grid,bfs,0,2,8,grid | bfs,21
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,sliding window,0,2,13,string | sliding window,35
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,graph,dijkstra,0,2,6,graph | dijkstra,15
+google,swe,l3,matrix,dynamic programming,0,1,12,matrix | dynamic programming,29
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l5,dynamic programming,dynamic programming,0,3,5,dynamic programming | dynamic programming,11
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,backtracking,dfs,0,1,1,backtracking | dfs,6
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,intervals,sweep line,0,1,11,intervals | sweep line,25
+google,swe,l3,divide conquer,binary search,0,1,4,divide conquer | binary search,9
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l4,intervals,sweep line,0,2,11,intervals | sweep line,25
+google,swe,l4,backtracking,dfs,0,2,1,backtracking | dfs,6
+google,swe,l4,dynamic programming,backtracking,0,2,5,dynamic programming | backtracking,10
+google,swe,l4,heap,heap,0,2,10,heap | heap,24
+google,swe,l4,intervals,sweep line,0,2,11,intervals | sweep line,25
+google,swe,l3,divide conquer,binary search,0,1,4,divide conquer | binary search,9
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l4,string,binary search,0,2,13,string | binary search,31
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,intervals,sweep line,0,2,11,intervals | sweep line,25
+google,swe,l4,heap,heap,0,2,10,heap | heap,24
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,hashing,hashing,0,2,9,hashing | hashing,23
+google,swe,l4,graph,topological sort,0,2,6,graph | topological sort,19
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,tree,bfs,0,1,14,tree | bfs,37
+google,swe,l3,matrix,dfs,0,1,12,matrix | dfs,28
+google,swe,l3,matrix,bfs,0,1,12,matrix | bfs,27
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,array,greedy,0,1,0,array | greedy,2
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,matrix,dfs,0,1,12,matrix | dfs,28
+google,swe,l3,matrix,dynamic programming,0,1,12,matrix | dynamic programming,29
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,heap,heap,0,2,10,heap | heap,24
+google,swe,l4,intervals,sweep line,0,2,11,intervals | sweep line,25
+google,swe,l4,graph,dijkstra,0,2,6,graph | dijkstra,15
+google,swe,l4,heap,heap,0,2,10,heap | heap,24
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe intern,intern,graph,bfs,1,0,6,graph | bfs,13
+google,swe intern,intern,graph,dfs,1,0,6,graph | dfs,14
+google,swe intern,intern,array,sliding window,1,0,0,array | sliding window,4
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,string,binary search,0,2,13,string | binary search,31
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe intern,intern,string,hashing,1,0,13,string | hashing,34
+google,swe intern,intern,heap,heap,1,0,10,heap | heap,24
+google,swe intern,intern,graph,dfs,1,0,6,graph | dfs,14
+google,swe intern,intern,array,sliding window,1,0,0,array | sliding window,4
+google,swe intern,intern,array,sliding window,1,0,0,array | sliding window,4
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,string,backtracking,0,2,13,string | backtracking,30
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l3,string,greedy,0,1,13,string | greedy,33
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l3,array,binary search,0,1,0,array | binary search,0
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,graph,topological sort,0,1,6,graph | topological sort,19
+google,swe,l3,graph,topological sort,0,1,6,graph | topological sort,19
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,grid,dfs,0,2,8,grid | dfs,22
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,matrix,bfs,0,2,12,matrix | bfs,27
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,matrix,bfs,0,2,12,matrix | bfs,27
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,topological sort,0,2,6,graph | topological sort,19
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l4,hashing,hashing,0,2,9,hashing | hashing,23
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,dynamic programming,greedy,0,2,5,dynamic programming | greedy,12
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l3,greedy,heap,0,1,7,greedy | heap,20
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l5,graph,dfs,0,3,6,graph | dfs,14
+google,swe,l5,graph,dsu,0,3,6,graph | dsu,16
+google,swe,l5,graph,topological sort,0,3,6,graph | topological sort,19
+google,swe,l5,graph,topological sort,0,3,6,graph | topological sort,19
+google,swe intern,intern,dynamic programming,dynamic programming,1,0,5,dynamic programming | dynamic programming,11
+google,swe,intern,string,binary search,0,0,13,string | binary search,31
+google,swe intern,intern,graph,bfs,1,0,6,graph | bfs,13
+google,swe intern,intern,graph,bfs,1,0,6,graph | bfs,13
+google,swe intern,intern,matrix,backtracking,1,0,12,matrix | backtracking,26
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,string,dynamic programming,0,1,13,string | dynamic programming,32
+google,swe,l3,string,backtracking,0,1,13,string | backtracking,30
+google,swe,l4,graph,topological sort,0,2,6,graph | topological sort,19
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,array,binary search,0,2,0,array | binary search,0
+google,swe intern,intern,graph,dfs,1,0,6,graph | dfs,14
+google,swe intern,intern,dynamic programming,dynamic programming,1,0,5,dynamic programming | dynamic programming,11
+google,swe,l4,graph,dijkstra,0,2,6,graph | dijkstra,15
+google,swe,l4,matrix,dynamic programming,0,2,12,matrix | dynamic programming,29
+google,swe,l4,divide and conquer,greedy,0,2,3,divide and conquer | greedy,8
+google,swe intern,intern,string,hashing,1,0,13,string | hashing,34
+google,swe intern,intern,graph,topological sort,1,0,6,graph | topological sort,19
+google,swe intern,intern,heap,heap,1,0,10,heap | heap,24
+google,swe,l5,graph,dsu,0,3,6,graph | dsu,16
+google,swe,l5,graph,dsu,0,3,6,graph | dsu,16
+google,swe,intern,graph,bfs,0,0,6,graph | bfs,13
+google,swe,intern,string,hashing,0,0,13,string | hashing,34
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe intern,intern,string,hashing,1,0,13,string | hashing,34
+google,swe,l5,heap,heap,0,3,10,heap | heap,24
+google,swe,l5,string,binary search,0,3,13,string | binary search,31
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,string,dynamic programming,0,1,13,string | dynamic programming,32
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,topological sort,0,1,6,graph | topological sort,19
+google,swe,l3,tree,bfs,0,1,14,tree | bfs,37
+google,swe,l3,graph,topological sort,0,1,6,graph | topological sort,19
+google,swe,l3,string,dynamic programming,0,1,13,string | dynamic programming,32
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe intern,intern,dynamic programming,dynamic programming,1,0,5,dynamic programming | dynamic programming,11
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,hashing,hashing,0,1,9,hashing | hashing,23
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,topological sort,0,1,6,graph | topological sort,19
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l3,graph,dsu,0,1,6,graph | dsu,16
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l3,binary search,binary search,0,1,2,binary search | binary search,7
+google,swe,l3,hashing,hashing,0,1,9,hashing | hashing,23
+google,swe intern,l3,hashing,hashing,1,1,9,hashing | hashing,23
+google,swe intern,l3,graph,bfs,1,1,6,graph | bfs,13
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,graph,dsu,0,1,6,graph | dsu,16
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,divide and conquer,greedy,0,2,3,divide and conquer | greedy,8
+google,swe,l4,hashing,hashing,0,2,9,hashing | hashing,23
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,tree,bfs,0,2,14,tree | bfs,37
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,hashing,hashing,0,2,9,hashing | hashing,23
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,dijkstra,0,2,6,graph | dijkstra,15
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,divide and conquer,greedy,0,2,3,divide and conquer | greedy,8
+google,swe,l4,hashing,hashing,0,2,9,hashing | hashing,23
+google,swe intern,intern,binary search,binary search,1,0,2,binary search | binary search,7
+google,swe intern,intern,graph,bfs,1,0,6,graph | bfs,13
+google,swe intern,intern,graph,dfs,1,0,6,graph | dfs,14
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,binary search,binary search,0,1,2,binary search | binary search,7
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,graph,dsu,0,1,6,graph | dsu,16
+google,swe,intern,graph,bfs,0,0,6,graph | bfs,13
+google,swe,intern,string,hashing,0,0,13,string | hashing,34
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,dynamic programming,backtracking,0,1,5,dynamic programming | backtracking,10
+google,swe,l3,string,backtracking,0,1,13,string | backtracking,30
+google,swe,l3,string,greedy,0,1,13,string | greedy,33
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,dynamic programming,backtracking,0,2,5,dynamic programming | backtracking,10
+google,swe,l4,string,backtracking,0,2,13,string | backtracking,30
+google,swe,l4,string,greedy,0,2,13,string | greedy,33
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,tree,bfs,0,2,14,tree | bfs,37
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l3,array,binary search,0,1,0,array | binary search,0
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,string,dynamic programming,0,1,13,string | dynamic programming,32
+google,swe,l3,string,backtracking,0,1,13,string | backtracking,30
+google,swe,l3,array,greedy,0,1,0,array | greedy,2
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,grid,bfs,0,2,8,grid | bfs,21
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,string,greedy,0,2,13,string | greedy,33
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,matrix,bfs,0,2,12,matrix | bfs,27
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,graph,dynamic programming,0,2,6,graph | dynamic programming,17
+google,swe,l4,graph,dynamic programming,0,2,6,graph | dynamic programming,17
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,grid,bfs,0,2,8,grid | bfs,21
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,array,binary search,0,2,0,array | binary search,0
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,matrix,bfs,0,2,12,matrix | bfs,27
+google,swe,l4,matrix,dynamic programming,0,2,12,matrix | dynamic programming,29
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,graph,dynamic programming,0,2,6,graph | dynamic programming,17
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,array,sliding window,0,1,0,array | sliding window,4
+google,swe,l3,string,two pointer,0,1,13,string | two pointer,36
+google,swe,l3,string,sliding window,0,1,13,string | sliding window,35
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,graph,dsu,0,1,6,graph | dsu,16
+google,swe,l3,string,dynamic programming,0,1,13,string | dynamic programming,32
+google,swe,l3,matrix,dynamic programming,0,1,12,matrix | dynamic programming,29
+google,swe,l3,matrix,bfs,0,1,12,matrix | bfs,27
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l3,array,greedy,0,1,0,array | greedy,2
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l4,array,binary search,0,2,0,array | binary search,0
+google,swe,l4,array,greedy,0,2,0,array | greedy,2
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,sliding window,0,2,13,string | sliding window,35
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,tree,bfs,0,2,14,tree | bfs,37
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l5,dynamic programming,dynamic programming,0,3,5,dynamic programming | dynamic programming,11
+google,swe,l5,dynamic programming,greedy,0,3,5,dynamic programming | greedy,12
+google,swe,l5,graph,dynamic programming,0,3,6,graph | dynamic programming,17
+google,swe,l5,graph,greedy,0,3,6,graph | greedy,18
+google,swe,l4,array,binary search,0,2,0,array | binary search,0
+google,swe,l4,grid,bfs,0,2,8,grid | bfs,21
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,dijkstra,0,2,6,graph | dijkstra,15
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,string,two pointer,0,1,13,string | two pointer,36
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,tree,bfs,0,2,14,tree | bfs,37
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,string,two pointer,0,1,13,string | two pointer,36
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,greedy,0,2,0,array | greedy,2
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,greedy,0,2,13,string | greedy,33
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,tree,bfs,0,2,14,tree | bfs,37
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l4,graph,topological sort,0,2,6,graph | topological sort,19
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l4,string,greedy,0,2,13,string | greedy,33
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,bfs,0,1,14,tree | bfs,37
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l4,array,binary search,0,2,0,array | binary search,0
+google,swe,l4,matrix,dfs,0,2,12,matrix | dfs,28
+google,swe,l4,matrix,backtracking,0,2,12,matrix | backtracking,26
+google,swe,l4,grid,dfs,0,2,8,grid | dfs,22
+google,swe,l3,array,dfs,0,1,0,array | dfs,1
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,string,two pointer,0,1,13,string | two pointer,36
+google,swe,l4,matrix,bfs,0,2,12,matrix | bfs,27
+google,swe,l4,matrix,dynamic programming,0,2,12,matrix | dynamic programming,29
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,bfs,0,1,14,tree | bfs,37
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,topological sort,0,2,6,graph | topological sort,19
+google,swe,l5,array,greedy,0,3,0,array | greedy,2
+google,swe,l5,array,hashing,0,3,0,array | hashing,3
+google,swe,l5,string,greedy,0,3,13,string | greedy,33
+google,swe,l5,string,hashing,0,3,13,string | hashing,34
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,hashing,hashing,0,2,9,hashing | hashing,23
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,dynamic programming,greedy,0,2,5,dynamic programming | greedy,12
+google,swe,l4,graph,dynamic programming,0,2,6,graph | dynamic programming,17
+google,swe,l4,graph,greedy,0,2,6,graph | greedy,18
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,heap,heap,0,2,10,heap | heap,24
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,bfs,0,1,14,tree | bfs,37
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,topological sort,0,2,6,graph | topological sort,19
+google,swe,l5,array,greedy,0,3,0,array | greedy,2
+google,swe,l5,array,hashing,0,3,0,array | hashing,3
+google,swe,l5,string,greedy,0,3,13,string | greedy,33
+google,swe,l5,string,hashing,0,3,13,string | hashing,34
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,tree,bfs,0,1,14,tree | bfs,37
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l4,array,binary search,0,2,0,array | binary search,0
+google,swe,l4,matrix,dfs,0,2,12,matrix | dfs,28
+google,swe,l4,matrix,backtracking,0,2,12,matrix | backtracking,26
+google,swe,l4,grid,dfs,0,2,8,grid | dfs,22
+google,swe,l3,array,dfs,0,1,0,array | dfs,1
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,string,two pointer,0,1,13,string | two pointer,36
+google,swe,l4,matrix,bfs,0,2,12,matrix | bfs,27
+google,swe,l4,matrix,dynamic programming,0,2,12,matrix | dynamic programming,29
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,greedy,0,2,0,array | greedy,2
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,greedy,0,2,13,string | greedy,33
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,tree,bfs,0,2,14,tree | bfs,37
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l3,tree,dfs,0,1,14,tree | dfs,38
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l4,graph,topological sort,0,2,6,graph | topological sort,19
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,string,dynamic programming,0,2,13,string | dynamic programming,32
+google,swe,l5,graph,dfs,0,3,6,graph | dfs,14
+google,swe,l5,graph,dynamic programming,0,3,6,graph | dynamic programming,17
+google,swe,l5,dynamic programming,dynamic programming,0,3,5,dynamic programming | dynamic programming,11
+google,swe,l5,array,greedy,0,3,0,array | greedy,2
+google,swe,l5,dynamic programming,greedy,0,3,5,dynamic programming | greedy,12
+google,swe,l5,dynamic programming,dynamic programming,0,3,5,dynamic programming | dynamic programming,11
+google,swe,l5,graph,dfs,0,3,6,graph | dfs,14
+google,swe,l5,graph,bfs,0,3,6,graph | bfs,13
+google,swe,l5,tree,dfs,0,3,14,tree | dfs,38
+google,swe,l5,tree,bfs,0,3,14,tree | bfs,37
+google,swe intern,intern,array,two pointer,1,0,0,array | two pointer,5
+google,swe intern,intern,array,hashing,1,0,0,array | hashing,3
+google,swe intern,intern,string,two pointer,1,0,13,string | two pointer,36
+google,swe intern,intern,string,hashing,1,0,13,string | hashing,34
+google,swe intern,intern,array,hashing,1,0,0,array | hashing,3
+google,swe intern,intern,array,greedy,1,0,0,array | greedy,2
+google,swe intern,intern,string,hashing,1,0,13,string | hashing,34
+google,swe intern,intern,string,greedy,1,0,13,string | greedy,33
+google,swe intern,intern,array,two pointer,1,0,0,array | two pointer,5
+google,swe intern,intern,string,two pointer,1,0,13,string | two pointer,36
+google,swe intern,intern,array,sliding window,1,0,0,array | sliding window,4
+google,swe intern,intern,string,sliding window,1,0,13,string | sliding window,35
+google,swe intern,intern,array,hashing,1,0,0,array | hashing,3
+google,swe intern,intern,array,two pointer,1,0,0,array | two pointer,5
+google,swe intern,intern,string,hashing,1,0,13,string | hashing,34
+google,swe intern,intern,string,two pointer,1,0,13,string | two pointer,36
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,string,sliding window,0,2,13,string | sliding window,35
+google,swe,l5,array,dfs,0,3,0,array | dfs,1
+google,swe,l5,array,greedy,0,3,0,array | greedy,2
+google,swe,l5,graph,dfs,0,3,6,graph | dfs,14
+google,swe,l5,graph,greedy,0,3,6,graph | greedy,18
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,string,two pointer,0,1,13,string | two pointer,36
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,string,two pointer,0,1,13,string | two pointer,36
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,string,sliding window,0,2,13,string | sliding window,35
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,array,greedy,0,2,0,array | greedy,2
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,string,greedy,0,2,13,string | greedy,33
+google,swe,l4,array,binary search,0,2,0,array | binary search,0
+google,swe,l4,array,greedy,0,2,0,array | greedy,2
+google,swe,l5,array,dfs,0,3,0,array | dfs,1
+google,swe,l5,array,greedy,0,3,0,array | greedy,2
+google,swe,l5,graph,dfs,0,3,6,graph | dfs,14
+google,swe,l5,graph,greedy,0,3,6,graph | greedy,18
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,array,sliding window,0,2,0,array | sliding window,4
+google,swe,l4,array,greedy,0,2,0,array | greedy,2
+google,swe,l4,string,sliding window,0,2,13,string | sliding window,35
+google,swe,l4,string,greedy,0,2,13,string | greedy,33
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l3,graph,bfs,0,1,6,graph | bfs,13
+google,swe,l4,array,dfs,0,2,0,array | dfs,1
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe,l4,tree,bfs,0,2,14,tree | bfs,37
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,array,greedy,0,2,0,array | greedy,2
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,string,greedy,0,2,13,string | greedy,33
+google,swe,l4,array,hashing,0,2,0,array | hashing,3
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l4,string,two pointer,0,2,13,string | two pointer,36
+google,swe,l3,array,hashing,0,1,0,array | hashing,3
+google,swe,l3,array,two pointer,0,1,0,array | two pointer,5
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,string,two pointer,0,1,13,string | two pointer,36
+google,swe,l4,string,hashing,0,2,13,string | hashing,34
+google,swe,l3,array,greedy,0,1,0,array | greedy,2
+google,swe,l3,string,greedy,0,1,13,string | greedy,33
+google,swe,l4,matrix,bfs,0,2,12,matrix | bfs,27
+google,swe,l4,graph,greedy,0,2,6,graph | greedy,18
+google,swe,l4,graph,bfs,0,2,6,graph | bfs,13
+google,swe,l4,graph,topological sort,0,2,6,graph | topological sort,19
+google,swe,l4,graph,dfs,0,2,6,graph | dfs,14
+google,swe,l4,dynamic programming,dynamic programming,0,2,5,dynamic programming | dynamic programming,11
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,hashing,hashing,0,2,9,hashing | hashing,23
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
+google,swe intern,l3,hashing,hashing,1,1,9,hashing | hashing,23
+google,swe intern,l3,graph,bfs,1,1,6,graph | bfs,13
+google,swe,l3,dynamic programming,dynamic programming,0,1,5,dynamic programming | dynamic programming,11
+google,swe,l3,graph,dsu,0,1,6,graph | dsu,16
+google,swe intern,intern,array,greedy,1,0,0,array | greedy,2
+google,swe,l3,heap,heap,0,1,10,heap | heap,24
+google,swe,l3,binary search,binary search,0,1,2,binary search | binary search,7
+google,swe,l3,hashing,hashing,0,1,9,hashing | hashing,23
+google,swe,l3,string,hashing,0,1,13,string | hashing,34
+google,swe,l3,hashing,hashing,0,1,9,hashing | hashing,23
+google,swe,l3,graph,dfs,0,1,6,graph | dfs,14
+google,swe,l3,graph,topological sort,0,1,6,graph | topological sort,19
+google,swe,l3,graph,dijkstra,0,1,6,graph | dijkstra,15
+google,swe,l3,graph,dsu,0,1,6,graph | dsu,16
+google,swe intern,intern,dynamic programming,dynamic programming,1,0,5,dynamic programming | dynamic programming,11
+google,swe,l4,array,two pointer,0,2,0,array | two pointer,5
+google,swe,l4,hashing,hashing,0,2,9,hashing | hashing,23
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,graph,dsu,0,2,6,graph | dsu,16
+google,swe,l4,tree,dfs,0,2,14,tree | dfs,38
